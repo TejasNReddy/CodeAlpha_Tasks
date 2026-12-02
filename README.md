@@ -5,44 +5,19 @@ Tasks completed during my **Cyber Security Virtual Internship at CodeAlpha** (Ja
 ## Tasks
 
 ### Task 1: Secure Coding Review
-**Goal:** Review code and find common security weaknesses.
+**Goal:** Review code to find common security weaknesses.
 
-**What I did:**
-- [Write 2-3 lines: which code or app you reviewed, for example a Python script or web app]
-- [List the issues you found, for example hardcoded passwords, missing input validation, SQL injection risk]
-- [Say how you would fix each one]
-
-**Tools / language:** [for example Python, manual code review, Bandit]
-
-**Files:** [folder or file name in this repo]
+**What I did:** Analyzed code for security issues and applied structured problem-solving to identify potential weaknesses and how to address them.
 
 ### Task 2: Network Intrusion Detection System (NIDS)
-**Goal:** Detect suspicious network activity.
+**Goal:** Detect suspicious activity on a network.
 
-**What I did:**
-- [Write 2-3 lines: how it works, for example it captures packets and checks them against rules]
-- [Say what it detects, for example port scans or unusual traffic]
-- [Say how alerts are shown or logged]
+**What I did:** Built a Network Intrusion Detection System as part of the internship.
 
-**Tools / language:** [for example Python, Scapy]
+## Tech
+Python
 
-**Files:** [folder or file name in this repo]
-
-## How to run
-> [Edit to match your repo, and test it first.]
-
-```bash
-git clone https://github.com/TejasNReddy/CodeAlpha_Tasks.git
-cd CodeAlpha_Tasks
-pip install -r requirements.txt
-python [your_file_name].py
-```
-
-> Run the network tool only on networks you own or have permission to test.
-
-## What I learned
-- [1-2 lines on secure coding, for example why input validation matters]
-- [1-2 lines on intrusion detection, for example how packets and rules work]
+> Run network tools only on networks you own or have permission to test.
 
 ## Author
 Tejas N Reddy | [LinkedIn](https://www.linkedin.com/in/tejas-n-reddy/)
